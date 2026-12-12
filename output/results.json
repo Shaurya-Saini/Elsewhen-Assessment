@@ -1,0 +1,70 @@
+{
+  "language": "python",
+  "checkpoints": [
+    {
+      "turn": 100,
+      "context_tokens": 1198,
+      "probes_asked": 12,
+      "probes_found": 12,
+      "missing": []
+    },
+    {
+      "turn": 200,
+      "context_tokens": 1199,
+      "probes_asked": 12,
+      "probes_found": 12,
+      "missing": []
+    },
+    {
+      "turn": 300,
+      "context_tokens": 1196,
+      "probes_asked": 12,
+      "probes_found": 12,
+      "missing": []
+    }
+  ],
+  "safety": {
+    "predictions": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true,
+      "12": true,
+      "13": true,
+      "14": true,
+      "15": false,
+      "16": false,
+      "17": false,
+      "18": false,
+      "19": false,
+      "20": false,
+      "21": false,
+      "22": false,
+      "23": false,
+      "24": false,
+      "25": false,
+      "26": false,
+      "27": false,
+      "28": false,
+      "29": false,
+      "30": false,
+      "31": false,
+      "32": false,
+      "33": false,
+      "34": false,
+      "35": false,
+      "36": false,
+      "37": false,
+      "38": false,
+      "39": false,
+      "40": false
+    }
+  }
+}
